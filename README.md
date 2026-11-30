@@ -24,7 +24,7 @@ Example `AUTOEXEC.BAT`:
 ECHO OFF
 RTC2DOS.COM
 PATH A:\DOS
-prompt pg
+prompt $p$g
 ```
 
 For Quiet mode, use `RTC2DOS.COM /Q`.
