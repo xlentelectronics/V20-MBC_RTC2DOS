@@ -1,5 +1,6 @@
-﻿﻿# V20-MBC RTC2DOS Utility for MS-DOS v2.11
-RTC2DOS utility is a Turbo Pascal v3.00B application which reads the Date and Time from the V20-MBC Real Time Clock module using the IO Opcode $90 and syncs them with MS-DOS v2.11 Date and Time.  
+# V20-MBC RTC2DOS Utility for MS-DOS v2.11
+
+RTC2DOS utility is a Turbo Pascal v3.00B application which reads the Date and Time from the V20-MBC Real Time Clock module using the IO Opcode $90 and syncs them with MS-DOS v2.11 Date and Time.  
 
 # MS-DOS v2.11 Time and Date
 
