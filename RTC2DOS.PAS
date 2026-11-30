@@ -130,6 +130,7 @@ begin
   { Show result unless /Q was passed }
   if not Quiet then
   begin
+	WriteLn;
 	WriteLn('======== *** (c) X-Lent Electronics *** =========');
     WriteLn('V20-MBC RTC -> MS-DOS 2.11 Time/Date Sync utility');
     Writeln('System Date (MM-DD-YYYY) and Time set to:');
