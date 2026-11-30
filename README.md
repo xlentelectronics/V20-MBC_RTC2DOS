@@ -25,13 +25,14 @@ RTC2DOS.COM
 PATH A:\DOS  
 prompt $p$g  
 
-For Quiet mode, RTC2DOS.COM /Q. 
+For Quiet mode use RTC2DOS.COM /Q. 
 
 ## Switches
 
-When yo run RTC2DOS utility with out any options, then it will show a message on the screen and the actual Date and Time.
+When you run the RTC2DOS utility with out any options, then it will show a message on the screen and the actual Date and Time.
 
-RTC2DOS can be started with /Q, Quit mode, or with /?, Help screen. With /Q there will be no output to the screen except when an error occurs. /? shows the Help screen.
+RTC2DOS can be started with /Q, Quit mode, or with /?, Help screen. With /Q there will be no output to the screen, except when an error occurs.  
+/? shows the Help screen.
 
 <p align="center">
 <img src="https://github.com/xlentelectronics/V20-MBC_RTC2DOS/blob/main/Images/RTC2DOS_HELP.jpg" width="500" />
