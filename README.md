@@ -3,8 +3,8 @@
 
 # MS-DOS v2.11 Time and Date
 
-When you load OS Disk set 2, MS-DOS v2.11 you will notice that the Date and Time are not updated automatically. In IOS S260320-R241023 an IO Opcode $90 is presents to read in MS-DOS the Date and Time from the RTC module. However the handling of the RTC at boot is never implemented in the IO.SYS of MS DOS v2.11. By boot default the Date is set to 01-01-1980 and the Time to 00:00:00. The Date format in MS-DOS v2.11 is MM-DD-YYY.
- You can manually enter the right date and time of course, but that is not what you want. Therefore RTC2DOS utility has been developed to do this automatically for you.
+When you load OS Disk set 2, MS-DOS v2.11 you will notice that the Date and Time are not updated automatically. In IOS S260320-R241023 an IO Opcode $90 is presents to read in MS-DOS the Date and Time from the RTC module. However the handling of the RTC at boot is never implemented in the IO.SYS of MS-DOS v2.11. By Boot default the Date is set to 01-01-1980, MM-DD-YYYY format, and the Time to 00:00:00.  
+You can manually enter the right date and time of course, but that is not what you want. Therefore RTC2DOS utility has been developed to do this automatically for you.
 
 # RTC2DOS Utility
 
@@ -15,7 +15,7 @@ The RTC2DOS utility is a very small .com application which read the Date and Tim
 You can run the utility from the prompt or place it in Autoexec.bat. The last one is mostly recommended, so the Date and Time are automatically set at boot.
 
 <p align="center">
-<img src="https://github.com/xlentelectronics/V20-MBC_RTC2DOS/blob/main/Images/MSDOS_Screen.jpg" width="385" />
+<img src="https://github.com/xlentelectronics/V20-MBC_RTC2DOS/blob/main/Images/MSDOS_Screen.jpg" width="500" />
 </p>
 
 Example Autoexec.bat;  
@@ -33,7 +33,7 @@ When yo run RTC2DOS utility with out any options, then it will show a message on
 RTC2DOS can be started with /Q, Quit mode, or with /?, Help screen. With /Q there will be no output to the screen except when an error occurs. /? shows the Help screen.
 
 <p align="center">
-<img src="https://github.com/xlentelectronics/V20-MBC_RTC2DOS/blob/main/RTC2DOS/Images/RTC2DOS_HELP.jpg" width="385" />
+<img src="https://github.com/xlentelectronics/V20-MBC_RTC2DOS/blob/main/Images/RTC2DOS_HELP.jpg" width="500" />
 </p>
 
 
